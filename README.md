@@ -23,6 +23,10 @@ Rules in one minute:
 
 https://github.com/user-attachments/assets/50db6e72-36be-4aae-a066-c85d3fc0876d
 
+## Bringing AI into a company from scratch
+
+I started with an audit of how the company works and compared the pros and cons of different ways to use AI. As a result, the company moved to corporate Claude. I set it up, introduced it step by step and trained other departments.
+
 ## Tools for work
 
 <img src="assets/perekonai.webp" align="left" width="320" alt="A training call with an AI customer on a phone screen">
@@ -65,6 +69,46 @@ I made it for myself. It suits anyone who has to follow a market.
 
 <br clear="left"><br>
 
+## Automations in n8n
+
+### Leads from ads go straight to the CRM
+
+A request from a Facebook or Instagram form appears in Odoo within five minutes, with the client's answers and the ad it came from. The sales team gets a card in Telegram, and no request is entered twice.
+
+<a href="assets/n8n-leads-en-full.webp"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/n8n-leads-en-full.webp">
+  <img src="assets/n8n-leads-en.webp" width="100%" alt="n8n workflow with 37 nodes that moves leads from Meta forms to Odoo">
+</picture></a>
+
+### Sales calls get scored
+
+A call is transcribed in tl;dv, AI scores the conversation, and the result is saved in the Odoo Surveys module.
+
+<a href="assets/n8n-calls-en-full.webp"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/n8n-calls-en-full.webp">
+  <img src="assets/n8n-calls-en.webp" width="100%" alt="n8n workflow that scores a tl;dv transcript and saves the result in Odoo Surveys">
+</picture></a>
+
+### Bookings through Instagram
+
+A client writes in direct messages and books there, and the booking goes to the CRM.
+
+<a href="assets/n8n-booking-en-full.webp"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/n8n-booking-en-full.webp">
+  <img src="assets/n8n-booking-en.webp" width="100%" alt="n8n workflow where an AI agent talks to a client and creates a booking in the CRM">
+</picture></a>
+
+### Product catalogue in social media
+
+Changes in 1C are published to Telegram and Instagram in minutes instead of an hour.
+
+<a href="assets/n8n-catalogue-en-full.webp"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/n8n-catalogue-en-full.webp">
+  <img src="assets/n8n-catalogue-en.webp" width="100%" alt="n8n workflow that publishes catalogue changes from 1C to Telegram and Instagram">
+</picture></a>
+
+<sub>The first diagram repeats the real workflow without client data. The other three are illustrations of how the process works.</sub>
+
 ## My own projects
 
 <img src="assets/school.webp" align="left" width="320" alt="Choosing a day and a free hour for a driving lesson">
@@ -101,6 +145,6 @@ Also: [slides on Claude, MCP and stolen API keys](https://claude-presentation-gu
 
 ## Let's talk
 
-Tell me what slows your team down: [@romansklez](https://t.me/romansklez) on Telegram.
+Tell me what slows your team down. Write to me on [Telegram](https://t.me/romansklez) or [LinkedIn](https://www.linkedin.com/in/romansklez/).
 
-<sub>The team game follows the rules of Secret Hitler and is shared under the same CC BY-NC-SA 4.0 licence. Theme, texts and artwork are its own.</sub>
+Roman Sklez

@@ -23,6 +23,10 @@
 
 https://github.com/user-attachments/assets/50db6e72-36be-4aae-a066-c85d3fc0876d
 
+## Впровадження ШІ в компанії з нуля
+
+Почав з аудиту роботи компанії й порівняв плюси та мінуси різних підходів до використання ШІ. За результатами компанія перейшла на корпоративний Claude. Я налаштував його, поступово впроваджував і навчав інші відділи.
+
 ## Інструменти для роботи
 
 <img src="assets/perekonai.webp" align="left" width="320" alt="Навчальний дзвінок зі ШІ-клієнтом на екрані телефона">
@@ -65,6 +69,46 @@ https://github.com/user-attachments/assets/50db6e72-36be-4aae-a066-c85d3fc0876d
 
 <br clear="left"><br>
 
+## Автоматизації на n8n
+
+### Заявки з реклами одразу в CRM
+
+Заявка з форми Facebook чи Instagram за п'ять хвилин з'являється в Odoo разом із відповідями клієнта й оголошенням, з якого він прийшов. Менеджери отримують картку в Telegram, і жодна заявка не записується двічі.
+
+<a href="assets/n8n-leads-uk-full.webp"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/n8n-leads-uk-full.webp">
+  <img src="assets/n8n-leads-uk.webp" width="100%" alt="Схема n8n з 37 вузлів, яка переносить заявки з форм Meta в Odoo">
+</picture></a>
+
+### Оцінка дзвінків відділу продажу
+
+Дзвінок розшифровує tl;dv, ШІ оцінює розмову, а результат записується в модуль «Опитування» в Odoo.
+
+<a href="assets/n8n-calls-uk-full.webp"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/n8n-calls-uk-full.webp">
+  <img src="assets/n8n-calls-uk.webp" width="100%" alt="Схема n8n, яка оцінює розшифровку з tl;dv і записує результат в опитування Odoo">
+</picture></a>
+
+### Бронювання через Instagram
+
+Клієнт пише в особисті повідомлення й там само бронює, а запис потрапляє в CRM.
+
+<a href="assets/n8n-booking-uk-full.webp"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/n8n-booking-uk-full.webp">
+  <img src="assets/n8n-booking-uk.webp" width="100%" alt="Схема n8n, де ШІ-агент розмовляє з клієнтом і створює бронювання в CRM">
+</picture></a>
+
+### Каталог товарів у соцмережах
+
+Зміни з 1С публікуються в Telegram та Instagram за хвилини замість години.
+
+<a href="assets/n8n-catalogue-uk-full.webp"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/n8n-catalogue-uk-full.webp">
+  <img src="assets/n8n-catalogue-uk.webp" width="100%" alt="Схема n8n, яка публікує зміни каталогу 1С у Telegram та Instagram">
+</picture></a>
+
+<sub>Перша схема повторює справжню, без даних замовника. Інші три показують, як влаштований процес.</sub>
+
 ## Власні проєкти
 
 <img src="assets/school.webp" align="left" width="320" alt="Вибір дня і вільної години для заняття з водіння">
@@ -101,6 +145,6 @@ https://github.com/user-attachments/assets/50db6e72-36be-4aae-a066-c85d3fc0876d
 
 ## Напишіть мені
 
-Розкажіть, що заважає вашій команді працювати: [@romansklez](https://t.me/romansklez) у Telegram.
+Розкажіть, що заважає вашій команді працювати. Пишіть у [Telegram](https://t.me/romansklez) або [LinkedIn](https://www.linkedin.com/in/romansklez/).
 
-<sub>Гра для команди побудована на правилах Secret Hitler і поширюється на тих самих умовах, CC BY-NC-SA 4.0. Тема, тексти й малюнки власні.</sub>
+Роман Склезь
