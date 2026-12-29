@@ -1,0 +1,39 @@
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#231f1a"/>
+      <stop offset="1" stop-color="#141210"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2c074"/>
+      <stop offset="1" stop-color="#d2933f"/>
+    </linearGradient>
+    <linearGradient id="amberBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e3a852"/>
+      <stop offset="1" stop-color="#b87f37"/>
+    </linearGradient>
+  </defs>
+
+  <!-- плитка приладу -->
+  <rect x="6" y="6" width="244" height="244" rx="54" fill="url(#tile)"/>
+  <rect x="6.75" y="6.75" width="242.5" height="242.5" rx="53.25"
+        fill="none" stroke="#e8d4b4" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <!-- диск бази даних: тіло -->
+  <g>
+    <path d="M68 80 V176 a60 22 0 0 0 120 0 V80 Z" fill="url(#amberBody)"/>
+    <!-- кільця-версії -->
+    <ellipse cx="128" cy="112" rx="60" ry="22" fill="#141210" fill-opacity="0.20"/>
+    <path d="M68 112 a60 22 0 0 0 120 0" fill="none" stroke="#5c3f17" stroke-opacity="0.55" stroke-width="3"/>
+    <path d="M68 144 a60 22 0 0 0 120 0" fill="none" stroke="#5c3f17" stroke-opacity="0.55" stroke-width="3"/>
+    <!-- верхня кришка диска -->
+    <ellipse cx="128" cy="80" rx="60" ry="22" fill="url(#amber)"/>
+    <ellipse cx="128" cy="80" rx="60" ry="22" fill="none" stroke="#fbe6c4" stroke-opacity="0.45" stroke-width="1.5"/>
+  </g>
+
+  <!-- промпт-каретка на кришці: символ «що це сховище для промптів» -->
+  <g stroke="#2a1d0c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.92">
+    <path d="M108 72 L122 80 L108 88"/>
+    <path d="M132 89 H150"/>
+  </g>
+</svg>
