@@ -75,37 +75,45 @@ I made it for myself. It suits anyone who has to follow a market.
 
 A request from a Facebook or Instagram form appears in Odoo within five minutes, with the client's answers and the ad it came from. The sales team gets a card in Telegram, and no request is entered twice.
 
+<p>
 <a href="assets/n8n-leads-en-full.webp"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/n8n-leads-en-full.webp">
   <img src="assets/n8n-leads-en.webp" width="100%" alt="n8n workflow with 37 nodes that moves leads from Meta forms to Odoo">
 </picture></a>
+</p>
 
 ### Sales calls get scored
 
 A call is transcribed in tl;dv, AI scores the conversation, and the result is saved in the Odoo Surveys module.
 
+<p>
 <a href="assets/n8n-calls-en-full.webp"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/n8n-calls-en-full.webp">
   <img src="assets/n8n-calls-en.webp" width="100%" alt="n8n workflow that scores a tl;dv transcript and saves the result in Odoo Surveys">
 </picture></a>
+</p>
 
 ### Bookings through Instagram
 
 A client writes in direct messages and books there, and the booking goes to the CRM.
 
+<p>
 <a href="assets/n8n-booking-en-full.webp"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/n8n-booking-en-full.webp">
   <img src="assets/n8n-booking-en.webp" width="100%" alt="n8n workflow where an AI agent talks to a client and creates a booking in the CRM">
 </picture></a>
+</p>
 
 ### Product catalogue in social media
 
 Changes in 1C are published to Telegram and Instagram in minutes instead of an hour.
 
+<p>
 <a href="assets/n8n-catalogue-en-full.webp"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/n8n-catalogue-en-full.webp">
   <img src="assets/n8n-catalogue-en.webp" width="100%" alt="n8n workflow that publishes catalogue changes from 1C to Telegram and Instagram">
 </picture></a>
+</p>
 
 <sub>The first diagram repeats the real workflow without client data. The other three are illustrations of how the process works.</sub>
 

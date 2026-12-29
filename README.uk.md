@@ -75,37 +75,45 @@ https://github.com/user-attachments/assets/50db6e72-36be-4aae-a066-c85d3fc0876d
 
 Заявка з форми Facebook чи Instagram за п'ять хвилин з'являється в Odoo разом із відповідями клієнта й оголошенням, з якого він прийшов. Менеджери отримують картку в Telegram, і жодна заявка не записується двічі.
 
+<p>
 <a href="assets/n8n-leads-uk-full.webp"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/n8n-leads-uk-full.webp">
   <img src="assets/n8n-leads-uk.webp" width="100%" alt="Схема n8n з 37 вузлів, яка переносить заявки з форм Meta в Odoo">
 </picture></a>
+</p>
 
 ### Оцінка дзвінків відділу продажу
 
 Дзвінок розшифровує tl;dv, ШІ оцінює розмову, а результат записується в модуль «Опитування» в Odoo.
 
+<p>
 <a href="assets/n8n-calls-uk-full.webp"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/n8n-calls-uk-full.webp">
   <img src="assets/n8n-calls-uk.webp" width="100%" alt="Схема n8n, яка оцінює розшифровку з tl;dv і записує результат в опитування Odoo">
 </picture></a>
+</p>
 
 ### Бронювання через Instagram
 
 Клієнт пише в особисті повідомлення й там само бронює, а запис потрапляє в CRM.
 
+<p>
 <a href="assets/n8n-booking-uk-full.webp"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/n8n-booking-uk-full.webp">
   <img src="assets/n8n-booking-uk.webp" width="100%" alt="Схема n8n, де ШІ-агент розмовляє з клієнтом і створює бронювання в CRM">
 </picture></a>
+</p>
 
 ### Каталог товарів у соцмережах
 
 Зміни з 1С публікуються в Telegram та Instagram за хвилини замість години.
 
+<p>
 <a href="assets/n8n-catalogue-uk-full.webp"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/n8n-catalogue-uk-full.webp">
   <img src="assets/n8n-catalogue-uk.webp" width="100%" alt="Схема n8n, яка публікує зміни каталогу 1С у Telegram та Instagram">
 </picture></a>
+</p>
 
 <sub>Перша схема повторює справжню, без даних замовника. Інші три показують, як влаштований процес.</sub>
 
