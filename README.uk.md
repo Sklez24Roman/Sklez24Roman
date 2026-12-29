@@ -55,7 +55,7 @@ https://github.com/user-attachments/assets/50db6e72-36be-4aae-a066-c85d3fc0876d
 
 Одна сторінка показує, що сьогодні потребує уваги: де застрягли угоди, як пройшли дзвінки і що пропустили.
 
-Моє: вів обстеження продажів, з якого він виріс, і зібрав це демо. Дані вигадані.
+Моє: вів обстеження продажів, з якого він виріс, і спроєктував саму панель.
 
 <br clear="left"><br>
 
@@ -65,7 +65,7 @@ https://github.com/user-attachments/assets/50db6e72-36be-4aae-a066-c85d3fc0876d
 
 Один випуск замість десятків сайтів. Claude переглядає джерела за розкладом і надсилає до семи новин: що сталося, що з цим робити і звідки це.
 
-Зробив для себе. Підійде всім, хто стежить за ринком.
+Підійде всім, хто стежить за ринком.
 
 <br clear="left"><br>
 
@@ -78,7 +78,7 @@ https://github.com/user-attachments/assets/50db6e72-36be-4aae-a066-c85d3fc0876d
 <p>
 <a href="assets/n8n-leads-uk-full.webp"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/n8n-leads-uk-full.webp">
-  <img src="assets/n8n-leads-uk.webp" width="100%" alt="Схема n8n з 37 вузлів, яка переносить заявки з форм Meta в Odoo">
+  <img src="assets/n8n-leads-uk.webp" width="100%" alt="Схема n8n, яка переносить заявки з форм Meta в Odoo">
 </picture></a>
 </p>
 
@@ -115,8 +115,6 @@ https://github.com/user-attachments/assets/50db6e72-36be-4aae-a066-c85d3fc0876d
 </picture></a>
 </p>
 
-<sub>Перша схема повторює справжню, без даних замовника. Інші три показують, як влаштований процес.</sub>
-
 ## Власні проєкти
 
 <img src="assets/school.webp" align="left" width="320" alt="Вибір дня і вільної години для заняття з водіння">
@@ -135,7 +133,7 @@ https://github.com/user-attachments/assets/50db6e72-36be-4aae-a066-c85d3fc0876d
 
 Сховище, де промпт це продукт: з версіями, тестами й оцінками. Claude оцінює кожну версію за рубрикою через MCP, а дані лишаються на вашому комп'ютері.
 
-Десктоп-застосунок, який я зробив для власних промптів.
+Десктоп-застосунок для всіх, хто щодня працює з промптами.
 
 <br clear="left"><br>
 

@@ -55,7 +55,7 @@ My part: business analysis, prompts, the logic of conversations and the first mo
 
 One page shows what needs attention today: where deals are stuck, how the calls went and what was missed.
 
-My part: I led the sales audit behind it and built this demo. The data is fictional.
+My part: I led the sales audit behind it and designed the dashboard.
 
 <br clear="left"><br>
 
@@ -65,7 +65,7 @@ My part: I led the sales audit behind it and built this demo. The data is fictio
 
 One message instead of dozens of websites. Claude checks the sources on a schedule and sends up to seven items, each with what to do about it and a link to the source.
 
-I made it for myself. It suits anyone who has to follow a market.
+It suits anyone who has to follow a market.
 
 <br clear="left"><br>
 
@@ -78,7 +78,7 @@ A request from a Facebook or Instagram form appears in Odoo within five minutes,
 <p>
 <a href="assets/n8n-leads-en-full.webp"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/n8n-leads-en-full.webp">
-  <img src="assets/n8n-leads-en.webp" width="100%" alt="n8n workflow with 37 nodes that moves leads from Meta forms to Odoo">
+  <img src="assets/n8n-leads-en.webp" width="100%" alt="n8n workflow that moves leads from Meta forms to Odoo">
 </picture></a>
 </p>
 
@@ -115,8 +115,6 @@ Changes in 1C are published to Telegram and Instagram in minutes instead of an h
 </picture></a>
 </p>
 
-<sub>The first diagram repeats the real workflow without client data. The other three are illustrations of how the process works.</sub>
-
 ## My own projects
 
 <img src="assets/school.webp" align="left" width="320" alt="Choosing a day and a free hour for a driving lesson">
@@ -135,7 +133,7 @@ From niche analysis to a working first version in 4 days.
 
 A place where a prompt is a product, with versions, tests and scores. Claude reviews each version by a rubric through MCP, and the data stays on your computer.
 
-A desktop app I made for my own prompts.
+A desktop app for anyone who works with prompts every day.
 
 <br clear="left"><br>
 
