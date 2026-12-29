@@ -1,7 +1,9 @@
+<p>
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-uk-still.webp">
   <img src="assets/banner-uk.webp" width="100%" alt="Інструменти, з якими легше працювати. На моніторі по черзі шість моїх робіт.">
 </picture>
+</p>
 
 **Я Роман, архітектор AI-рішень і бізнес-аналітик.** Мені подобаються проєкти, що дають реальну користь фахівцям і компаніям. Починаю з вимог, показую клікабельний прототип і доводжу до запуску.
 
@@ -9,13 +11,17 @@
 
 ## Гра, щоб зіграти командою
 
-<a href="assets/zamovnyk-rules.mp4"><img src="assets/game-uk.webp" width="100%" alt="Три картки ролей з гри: Команда, Людина Замовника і Замовник під прикриттям"></a>
+<a href="https://office-party-game.vercel.app/rules"><img src="assets/game-uk.webp" width="100%" alt="Три картки ролей з гри: Команда, Людина Замовника і Замовник під прикриттям"></a>
 
 ### <img src="assets/logo-game.svg" width="26" height="26" align="top" alt=""> Замовник серед нас
 
 Студія закриває проєкт, а хтось із колег насправді Замовник і проштовхує безкоштовні правочки. Команда голосує, сперечається і вгадує, хто це. Грають у браузері під час відеодзвінка, від 5 до 14 людей.
 
-[Правила за хвилину (відео)](assets/zamovnyk-rules.mp4) | [Повні правила](https://office-party-game.vercel.app/rules) | [Напишіть, і зберемо гру для вашої команди](https://t.me/romansklez)
+[Повні правила](https://office-party-game.vercel.app/rules) | [Напишіть, і зберемо гру для вашої команди](https://t.me/romansklez)
+
+Правила за хвилину:
+
+https://github.com/user-attachments/assets/50db6e72-36be-4aae-a066-c85d3fc0876d
 
 ## Інструменти для роботи
 
@@ -27,7 +33,7 @@
 
 Моє: ідея, дослідження потреб і перший макет. Продукт розробляла команда.
 
-<br clear="left">
+<br clear="left"><br>
 
 <img src="assets/marichka.webp" align="left" width="320" alt="Чат, у якому ШІ пропонує ноутбук і оформлює замовлення">
 
@@ -37,7 +43,7 @@
 
 Моє: бізнес-аналіз, промпти, логіка розмови і перший макет. Продукт робить команда.
 
-<br clear="left">
+<br clear="left"><br>
 
 <img src="assets/cockpit.webp" align="left" width="320" alt="Кокпіт керівника продажу: оплати за вчора і стрічка дзвінків">
 
@@ -47,7 +53,7 @@
 
 Моє: вів обстеження продажів, з якого він виріс, і зібрав це демо. Дані вигадані.
 
-<br clear="left">
+<br clear="left"><br>
 
 <img src="assets/news.webp" align="left" width="320" alt="Випуск новин у Telegram, у кожній новині є дія">
 
@@ -57,7 +63,7 @@
 
 Зробив для себе. Підійде всім, хто стежить за ринком.
 
-<br clear="left">
+<br clear="left"><br>
 
 ## Власні проєкти
 
@@ -69,7 +75,7 @@
 
 Від аналізу ніші до робочої першої версії за 4 дні.
 
-<br clear="left">
+<br clear="left"><br>
 
 <img src="assets/prodb.webp" align="left" width="320" alt="Картка промпта з версією та оцінками Claude">
 
@@ -79,7 +85,7 @@
 
 Десктоп-застосунок, який я зробив для власних промптів.
 
-<br clear="left">
+<br clear="left"><br>
 
 <img src="assets/offer.webp" align="left" width="320" alt="Стартовий екран симулятора співбесіди">
 
@@ -89,7 +95,7 @@
 
 [Грати](https://vytorhuy-ofer.vercel.app) | [Код](https://github.com/Sklez24Roman/vytorhuy-ofer)
 
-<br clear="left">
+<br clear="left"><br>
 
 Ще є [слайди про Claude, MCP і крадіжку ключів API](https://claude-presentation-gules.vercel.app) та [великодній бій яйцями на двох](https://easter-egg-duel.vercel.app).
 
